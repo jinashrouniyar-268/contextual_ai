@@ -134,7 +134,7 @@ MIT
 ### Plugin Support
 
 For plugin-related issues, bugs, or feature requests:
-- **GitHub Issues**: [Report an issue](https://github.com/langgenius/dify-official-plugins/issues) (please mention "contextual_ai" plugin in your issue)
+- **GitHub Issues**: [Report an issue](https://github.com/jinashrouniyar-268/contextual_ai/issues) (please mention "contextual_ai" plugin in your issue)
 - **Email**: jinash.rouniyar@contextual.ai
 
 ### Contextual AI Service Support

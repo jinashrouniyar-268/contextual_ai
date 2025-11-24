@@ -134,7 +134,7 @@ MIT
 ### 插件支持
 
 有关插件相关问题、错误或功能请求：
-- **GitHub Issues**：[报告问题](https://github.com/langgenius/dify-official-plugins/issues)（请在您的问题中提及 "contextual_ai" 插件）
+- **GitHub Issues**：[报告问题](https://github.com/jinashrouniyar-268/contextual_ai/issues)（请在您的问题中提及 "contextual_ai" 插件）
 - **电子邮件**：jinash.rouniyar@contextual.ai
 
 ### Contextual AI 服务支持

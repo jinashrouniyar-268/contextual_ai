@@ -134,7 +134,7 @@ MIT
 ### プラグインサポート
 
 プラグイン関連の問題、バグ、または機能リクエストについては：
-- **GitHub Issues**：[問題を報告](https://github.com/langgenius/dify-official-plugins/issues)（問題に "contextual_ai" プラグインを記載してください）
+- **GitHub Issues**：[問題を報告](https://github.com/jinashrouniyar-268/contextual_ai/issues)（問題に "contextual_ai" プラグインを記載してください）
 - **メール**：jinash.rouniyar@contextual.ai
 
 ### Contextual AI サービスサポート
