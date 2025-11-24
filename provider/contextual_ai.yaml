@@ -1,0 +1,84 @@
+provider: contextual_ai
+label:
+  en_US: "Contextual AI"
+  zh_Hans: "Contextual AI"
+  pt_BR: "Contextual AI"
+  ja_JP: "Contextual AI"
+description:
+  en_US: "Contextual AI models including reranker and grounded language model (GLM)"
+  zh_Hans: "Contextual AI模型，包括重排序器和接地语言模型（GLM）"
+  ja_JP: "リランカーと接地言語モデル（GLM）を含むContextual AIモデル"
+  pt_BR: "Modelos Contextual AI incluindo reranker e modelo de linguagem fundamentado (GLM)"
+icon_small:
+  en_US: "icon.svg"
+icon_large:
+  en_US: "icon.svg"
+background: "#E5E7EB"
+help:
+  title:
+    en_US: "Get your API Key from Contextual AI"
+    zh_Hans: "从 Contextual AI 获取 API Key"
+    ja_JP: "Contextual AIからAPIキーを取得"
+    pt_BR: "Obtenha sua chave API do Contextual AI"
+  url:
+    en_US: "https://app.contextual.ai"
+supported_model_types:
+  - rerank
+  - llm
+configurate_methods:
+  - predefined-model
+  - customizable-model
+model_credential_schema:
+  model:
+    label:
+      en_US: Model Name
+      zh_Hans: 模型名称
+      ja_JP: モデル名
+      pt_BR: Nome do Modelo
+    placeholder:
+      en_US: Enter your model name (optional)
+      zh_Hans: 输入模型名称（可选）
+      ja_JP: モデル名を入力してください（オプション）
+      pt_BR: Insira o nome do modelo (opcional)
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+        zh_Hans: API密钥
+        ja_JP: APIキー
+        pt_BR: Chave API
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your Contextual AI API key
+        zh_Hans: 输入您的Contextual AI API密钥
+        ja_JP: Contextual AI APIキーを入力してください
+        pt_BR: Insira sua chave API do Contextual AI
+provider_credential_schema:
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+        zh_Hans: API密钥
+        ja_JP: APIキー
+        pt_BR: Chave API
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your Contextual AI API key
+        zh_Hans: 输入您的Contextual AI API密钥
+        ja_JP: Contextual AI APIキーを入力してください
+        pt_BR: Insira sua chave API do Contextual AI
+models:
+  rerank:
+    predefined:
+      - "models/rerank/*.yaml"
+  llm:
+    predefined:
+      - "models/llm/*.yaml"
+extra:
+  python:
+    provider_source: provider/contextual_ai.py
+    model_sources:
+      - models/rerank/rerank.py
+      - models/llm/llm.py

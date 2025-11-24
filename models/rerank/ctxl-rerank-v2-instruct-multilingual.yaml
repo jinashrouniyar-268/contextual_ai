@@ -1,0 +1,10 @@
+model: ctxl-rerank-v2-instruct-multilingual
+label:
+  en_US: ctxl-rerank-v2-instruct-multilingual
+  zh_Hans: ctxl-rerank-v2-instruct-multilingual
+  ja_JP: ctxl-rerank-v2-instruct-multilingual
+  pt_BR: ctxl-rerank-v2-instruct-multilingual
+model_type: rerank
+model_properties:
+  context_size: 8192
+

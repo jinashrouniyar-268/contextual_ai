@@ -1,0 +1,10 @@
+model: ctxl-rerank-v1-instruct
+label:
+  en_US: ctxl-rerank-v1-instruct
+  zh_Hans: ctxl-rerank-v1-instruct
+  ja_JP: ctxl-rerank-v1-instruct
+  pt_BR: ctxl-rerank-v1-instruct
+model_type: rerank
+model_properties:
+  context_size: 8192
+
